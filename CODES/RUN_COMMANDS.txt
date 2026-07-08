@@ -1,0 +1,38 @@
+ARGO FINAL RUN COMMANDS
+
+Terminal 1 - Robot Face:
+cd ~
+sudo env DISPLAY=:0 XAUTHORITY=/home/aish/.Xauthority python3 robot_face.py
+
+Terminal 2 - Portal / Rover / Arm / Camera:
+cd ~
+sudo -E /home/aish/servoenv/bin/python3 argo_mobile_remote_v7_human_response.py
+
+Phone portal:
+http://192.168.0.211:5000/?v=14
+
+Terminal 3 - Push-to-talk Voice + Small Rover Steps:
+cd ~
+sudo -E /home/aish/servoenv/bin/python3 argo_mic_push_to_talk_rover.py
+
+Optional smaller voice movement:
+sudo -E ARGO_STEP_SECONDS=0.18 /home/aish/servoenv/bin/python3 argo_mic_push_to_talk_rover.py
+
+Voice movement commands:
+move forward
+move backward
+turn left
+turn right
+reverse left
+reverse right
+stop
+
+Voice face commands:
+hello
+happy
+sad
+angry
+shocked
+sleep
+what is your name
+can you hear me
